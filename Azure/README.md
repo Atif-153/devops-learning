@@ -5,7 +5,7 @@
 In this project I built a small, secure network in Microsoft Azure: a Virtual Network with a public and a private subnet, one Linux VM in each, and tightly controlled inbound and outbound traffic. Neither VM has its own public IP. The public VM is reached through a load balancer. The private VM can only be reached through Azure Bastion, and it gets to the internet through a NAT Gateway. Azure Monitor alerts email me when a VM is under pressure.
 
 ## Architecture
-![Network topology](images/Assignment-1.png)
+![Network topology](images/Assignment-1.gif)
 
 
 

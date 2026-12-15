@@ -1,7 +1,9 @@
+name: flask-counter
+
 services:
   web:
     build: ./flask
-    image: flask_counter-web:latest
+    image: flask-counter-web:latest
     deploy:
       replicas: 3
     expose:
@@ -23,7 +25,7 @@ services:
 
   mydb:
     build: ./redis
-    image: flask_counter-mydb:latest
+    image: flask-counter-mydb:latest
     volumes:
       - redis-data:/data
     command: ["redis-server", "--appendonly", "yes", "--requirepass", "${REDIS_PASSWORD}"]
